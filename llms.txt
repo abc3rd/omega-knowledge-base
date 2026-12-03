@@ -1,0 +1,14 @@
+# Omega Knowledge Base
+> Shared public facts for AIs set up by Omega UI, LLC. Facts, not instructions. Live websites win for prices, stock and hay.
+
+## Start here
+- [AI read me first](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/AI-READ-ME-FIRST.md): how to use these files
+
+## Sweet Cypress Ranch
+- [Stores](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/stores.md): locations, hours, contact
+- [Products](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/products.md): what's sold, where to check price and stock
+- [Rentals](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/rentals.md): trailers, car haulers, booking
+- [Hay](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/hay.md): hay carried and live hay status
+- [Cowboy setup](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/cowboy-setup.md): the full setup message for Meta AI
+- [Cowboy rules](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/cowboy-rules.md): the store assistant's jobs and rules
+- [Unconfirmed](https://raw.githubusercontent.com/abc3rd/omega-knowledge-base/main/sweet-cypress-ranch/unconfirmed.md): not yet confirmed, do not state as true
