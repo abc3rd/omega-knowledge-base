@@ -1,7 +1,7 @@
-# The Daily Scoop
+# Sweet Cypress Ranch daily scoop
 
-**Wednesday, December 3, 2026 (evening)**
+Thursday, December 3, 2026, evening
 
-1. **Legal pad:** snap a photo of today's legal pad page and send it, so tomorrow's list gets sorted.
-2. **Al, your first decision:** how long do customers have to bring rental equipment back after their time ends, and what happens if it's late? Say how you want it, and that's what Cowboy will tell customers.
-3. **Tomorrow:** anything not done today moves to tomorrow. Add tomorrow's must-dos to the legal pad tonight.
+- Legal pad: today's legal pad page has not been photographed yet. A photo lets tomorrow's list get sorted.
+- Open decision for Al Curry: the store has not yet set how long customers have after their rental time ends to return equipment, or what happens when it comes back late.
+- Tomorrow: unfinished items carry over to tomorrow. Tomorrow's must-dos go on the legal pad tonight.
