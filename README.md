@@ -39,6 +39,8 @@ Only the owner's account writes to this repository. A proposal is never a change
 | [sweet-cypress-ranch/cowboy-setup.md](sweet-cypress-ranch/cowboy-setup.md) | The full Cowboy setup message that Meta AI reads from a link |
 | [sweet-cypress-ranch/cowboy-rules.md](sweet-cypress-ranch/cowboy-rules.md) | Cowboy, the store assistant: its jobs and its rules |
 | [sweet-cypress-ranch/unconfirmed.md](sweet-cypress-ranch/unconfirmed.md) | Facts seen somewhere but not yet confirmed. Do not repeat these as true |
+| [sweet-cypress-ranch/scoop.md](sweet-cypress-ranch/scoop.md) | The daily scoop that Cowboy reads to Al |
+| [al-curry-inc/helper-setup.md](al-curry-inc/helper-setup.md) | The full Al Curry Inc. helper setup message that Meta AI reads from a link |
 
 ## How facts get in
 
